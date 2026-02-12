@@ -27,7 +27,7 @@ public class empDetails {
 //	
 
 	public static void main(String[] args) {
-		List<String> arr = Arrays.asList("Richa", "Manan", "Shoaib", "Manan", "Harshit", "Richa","SHOaib");
+		List<String> arr = Arrays.asList("Richa", "Manan", "Shoaib", "Manan", "Harshit", "Richa","SHOaib", "saif");
 		
 		HashMap<String, Integer> mpp = new LinkedHashMap<String, Integer>();
 		List<String> res = new ArrayList<>();
